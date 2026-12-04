@@ -948,3 +948,28 @@ nav{
     line-height:1.7;
     letter-spacing:1px;
 }
+
+
+/* Bring the latest record to the front of the music page. */
+.music-page .music-feature{max-width:960px;margin:4.5rem auto 6rem;}
+.music-feature > .eyebrow{text-align:center;}
+.music-feature h2{margin-bottom:1.5rem;}
+.music-feature-grid{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:2.5rem;align-items:center;}
+.music-feature .album-cover{width:100%;margin:0;}
+.music-feature .album-links{justify-content:flex-start;gap:.7rem;margin:1.25rem 0;}
+.music-feature .album-links .buy-button{margin-top:0;}
+.music-page section[id]{scroll-margin-top:8rem;}
+@media(max-width:700px){
+    .music-page .music-feature{margin:3rem auto 4rem;}
+    .music-feature-grid{grid-template-columns:1fr;gap:1.5rem;text-align:center;}
+    .music-feature .album-cover{width:min(360px,100%);margin:0 auto;}
+    .music-feature .album-links{justify-content:center;}
+}
+
+/* Show the album artwork clearly, with details below it. */
+.store-page .album-card{padding:0;min-height:0;align-items:stretch;overflow:hidden;}
+.store-album-art{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#000;}
+.store-album-info{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:1.6rem;}
+
+/* Bring contact details closer to the navigation. */
+.booking-page{padding-top:3rem;}
